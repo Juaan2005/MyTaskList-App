@@ -27,7 +27,7 @@ MyTaskList App merupakan aplikasi mobile sederhana berbasis React Native (Expo) 
 
 > Tambahkan screenshot aplikasi dari HP fisik di bawah ini:
 
-![Screenshot Aplikasi](./hasil7.jpg)
+![Screenshot Aplikasi](./hasil7.jepg)
 
 ---
 
