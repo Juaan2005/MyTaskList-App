@@ -1,50 +1,61 @@
-# Welcome to your Expo app 👋
+# 📱 MyTaskList App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 👤 Identitas Mahasiswa
 
-## Get started
+* **Nama**: Juan Moses Tambunan
+* **NIM**: 243303621215
+* **Kelas**: 4 PagiA
 
-1. Install dependencies
+---
+
+## 📌 Deskripsi Aplikasi
+
+MyTaskList App merupakan aplikasi mobile sederhana berbasis React Native (Expo) yang digunakan untuk mencatat dan mengelola daftar tugas harian. Aplikasi ini membantu pengguna dalam menambahkan, melihat, dan menghapus tugas secara praktis.
+
+---
+
+## ✨ Fitur Aplikasi
+
+* [x] Menambahkan tugas (Add Task)
+* [x] Menampilkan daftar tugas (Task List)
+* [x] Menghapus tugas (Delete Task)
+* [x] Antarmuka sederhana dan mudah digunakan
+
+---
+
+## 📸 Screenshot Aplikasi
+
+> Tambahkan screenshot aplikasi dari HP fisik di bawah ini:
+
+![Screenshot Aplikasi](./hasil7.jpg)
+
+---
+
+## ⚙️ Teknologi yang Digunakan
+
+* React Native
+* Expo
+
+---
+
+## ▶️ Cara Menjalankan Aplikasi
+
+1. Install dependencies:
 
    ```bash
    npm install
    ```
-
-2. Start the app
+2. Jalankan aplikasi:
 
    ```bash
    npx expo start
    ```
+3. Scan QR menggunakan aplikasi Expo Go di HP
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🔗 Link Repository
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+👉 https://github.com/Juaan2005/MyTaskList-App
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
